@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Loja Musical</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <h1>Harmosom</h1>
+    <nav>
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="carrinho.html">Carrinho</a>
+    <a href="checkout.html">Finalizar compra</a>
+</nav>
+    <main>
+        <h2>Catálogo de produtos</h2>
+        <label for="busca">Buscar:</label>
+        <input type="text" id="busca" placeholder="Nome do instrumento">
+        <label for="categoria">Categoria:</label>
+        <select id="categoria">
+            <option value="todos">Todas</option>
+            <option value="Cordas">Cordas</option>
+            <option value="Teclas">Teclas</option>
+            <option value="Percussão">Percussão</option>
+        </select>
+        <div id="lista-produtos"></div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>

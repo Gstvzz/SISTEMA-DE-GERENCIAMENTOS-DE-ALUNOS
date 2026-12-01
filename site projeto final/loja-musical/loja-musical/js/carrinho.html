@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MusicStore - Instrumentos Musicais</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>Music<span>Store</span></h1>
+
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Instrumentos</a>
+            <a href="#">Acessórios</a>
+        </nav>
+
+        <button id="abrir-sacola" class="botao-sacola">
+            🛍 Sacola (<span id="contador">0</span>)
+        </button>
+    </header>
+
+    <main>
+        <section class="banner">
+            <h2>Instrumentos musicais para todos os momentos</h2>
+            <p>Encontre o instrumento ideal para você!</p>
+        </section>
+
+        <section class="produtos">
+            <h2>Nossos produtos</h2>
+
+            <div class="lista-produtos">
+
+                <div class="produto">
+                    <div class="imagem">🎸</div>
+                    <h3>Guitarra Elétrica</h3>
+                    <p>R$ 1.899,00</p>
+                    <button class="adicionar"
+                        data-id="1"
+                        data-nome="Guitarra Elétrica"
+                        data-preco="1899"
+                        data-imagem="🎸">
+                        Adicionar à sacola
+                    </button>
+                </div>
+
+                <div class="produto">
+                    <div class="imagem">🎹</div>
+                    <h3>Teclado Musical</h3>
+                    <p>R$ 1.299,00</p>
+                    <button class="adicionar"
+                        data-id="2"
+                        data-nome="Teclado Musical"
+                        data-preco="1299"
+                        data-imagem="🎹">
+                        Adicionar à sacola
+                    </button>
+                </div>
+
+                <div class="produto">
+                    <div class="imagem">🥁</div>
+                    <h3>Bateria Musical</h3>
+                    <p>R$ 2.499,00</p>
+                    <button class="adicionar"
+                        data-id="3"
+                        data-nome="Bateria Musical"
+                        data-preco="2499"
+                        data-imagem="🥁">
+                        Adicionar à sacola
+                    </button>
+                </div>
+
+                <div class="produto">
+                    <div class="imagem">🎧</div>
+                    <h3>Fone de Ouvido</h3>
+                    <p>R$ 599,00</p>
+                    <button class="adicionar"
+                        data-id="4"
+                        data-nome="Fone de Ouvido"
+                        data-preco="599"
+                        data-imagem="🎧">
+                        Adicionar à sacola
+                    </button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Fundo escuro -->
+    <div id="fundo" class="fundo"></div>
+
+    <!-- Sacola lateral -->
+    <aside id="sacola" class="sacola">
+
+        <div class="cabecalho-sacola">
+            <h2>Minha sacola</h2>
+            <button id="fechar-sacola">✕</button>
+        </div>
+
+        <div id="itens-sacola" class="itens-sacola">
+            <p class="vazio">Sua sacola está vazia.</p>
+        </div>
+
+        <div class="rodape-sacola">
+            <h3>Subtotal:
+                <span id="subtotal">R$ 0,00</span>
+            </h3>
+
+            <button id="finalizar">Finalizar compra</button>
+        </div>
+
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
